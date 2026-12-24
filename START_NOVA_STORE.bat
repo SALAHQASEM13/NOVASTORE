@@ -2,13 +2,13 @@
 setlocal
 cd /d "%~dp0"
 if errorlevel 1 (
-  echo Could not find the nova-web folder next to this launcher.
+  echo Could not access the project folder.
   pause
   exit /b 1
 )
 
 if not exist package.json (
-  echo Could not find package.json in the nova-web folder.
+  echo Could not find package.json in the project folder.
   pause
   exit /b 1
 )
