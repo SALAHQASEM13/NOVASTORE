@@ -1,6 +1,6 @@
 @echo off
 setlocal
-cd /d "%~dp0nova-web"
+cd /d "%~dp0"
 if errorlevel 1 (
   echo Could not find the nova-web folder next to this launcher.
   pause
